@@ -1,5 +1,5 @@
 const navItems = [
-  { label: "About", href: "#about" },
+  { label: "Hobbies", href: "#hobbies" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
@@ -10,7 +10,7 @@ function Navbar() {
     <header className="sticky top-0 z-50 border-b border-zinc-800/80 bg-zinc-950/85 backdrop-blur-md">
       <nav className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-6">
         <a href="#hero" className="font-display text-sm font-semibold tracking-[0.2em] text-zinc-100">
-          M. HASEEB KHAN
+          M H K
         </a>
         <ul className="flex items-center gap-5">
           {navItems.map((item) => (

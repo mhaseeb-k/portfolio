@@ -1,6 +1,6 @@
 import Navbar from "./components/Navbar";
-import About from "./sections/About";
 import Contact from "./sections/Contact";
+import Hobbies from "./sections/Hobbies";
 import Footer from "./sections/Footer";
 import Hero from "./sections/Hero";
 import Projects from "./sections/Projects";
@@ -12,7 +12,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
+        <Hobbies />
         <Projects />
         <Skills />
         <Contact />
