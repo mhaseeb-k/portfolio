@@ -1,16 +1,21 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a REACT + Vite project vibe-coded. Currently, this page is server-less hosted on cloudflare but I have plans to make it a proper web-app. 
 
-Currently, two official plugins are available:
+# Guide for me:
+How to get started?
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Run `npm install` after clonning it from github. It will install necessary dependencies.
+2. Run `npm run dev` after installing dependencies.
 
-## React Compiler
+Architecture:
+I have tried to implement spearation of concern as much as possible. This project uses modular approach. I have created separated folders for components, sections and pages. 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Date: 23 - 10 - 2026
+What's new?
+I have installed `react-router-dom` to make this site multipage and also created an Experimental page to understand the workflow.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# How to add a new page?
+1. Create page in pages folder.
+2. Add code into that page using existing components and sections or new ones.
+3. In app.jsx add route for that page

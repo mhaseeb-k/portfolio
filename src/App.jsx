@@ -1,24 +1,16 @@
-import Navbar from "./components/Navbar";
-import Contact from "./sections/Contact";
-import Hobbies from "./sections/Hobbies";
-import Footer from "./sections/Footer";
-import Hero from "./sections/Hero";
-import Projects from "./sections/Projects";
-import Skills from "./sections/Skills";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Home from "./pages/Home";
+import Experimental from "./pages/Experimental";
 
 function App() {
   return (
-    <div className="ambient-surface min-h-screen text-zinc-100">
-      <Navbar />
-      <main>
-        <Hero />
-        <Hobbies />
-        <Projects />
-        <Skills />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/dashboard" element={<Experimental />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
