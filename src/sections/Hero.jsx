@@ -1,28 +1,33 @@
-import Button from "../components/Button";
-
 function Hero() {
   return (
-    <section
-      id="hero"
-      className="mx-auto flex min-h-[calc(100vh-4rem)] w-full max-w-5xl items-center px-6 py-20"
-    >
-      <div className="max-w-3xl">
-        
-        <h1 className="font-display text-5xl font-semibold tracking-tight text-zinc-100 sm:text-7xl">
-          M. Haseeb Khan
+    <section id="hero" className="hero section-shell">
+      <div className="hero-copy">
+        <h1>
+          Muhammad
+          <br />
+          <span>Haseeb.</span>
         </h1>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-          I am a computer science student. I love to research how complex systems work. Python is my favourite programming language.  
+        <p className="hero-role">Software Engineer</p>
+        <p className="hero-summary">
+          I build practical software, connect AI to real workflows, and turn
+          complex problems into reliable products.
         </p>
-        <div className="mt-8 flex flex-wrap items-center gap-4">
-          <Button href="#contact">Let&apos;s Connect</Button>
-          <a
-            href="#projects"
-            className="text-sm font-medium uppercase tracking-[0.14em] text-zinc-400 transition hover:text-zinc-200"
-          >
-            View Projects
+        <div className="hero-actions">
+          <a className="button button-primary" href="mailto:mhaseebk.work@gmail.com?subject=Book%20a%20meeting">
+            Book a meeting
           </a>
+          <a className="button button-secondary" href="#projects">Explore work</a>
         </div>
+      </div>
+      <div className="hero-visual" aria-hidden="true">
+        <div className="particle-glow" />
+        {Array.from({ length: 22 }, (_, index) => (
+          <span className={`particle particle-${index + 1}`} key={index} />
+        ))}
+      </div>
+      <div className="hero-socials">
+        <a href="https://github.com/mhaseeb-k/" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/mhaseebkhan2005/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
       </div>
     </section>
   );

@@ -1,26 +1,17 @@
-import SectionTitle from "../components/SectionTitle";
-import Button from "../components/Button";
-
 function Contact() {
   return (
-    <section id="contact" className="border-t border-zinc-800/70 px-6 py-20">
-      <div className="mx-auto w-full max-w-5xl">
-        <SectionTitle
-          eyebrow="Contact"
-          title="Let&apos;s work together"
-          subtitle="I&apos;m open to opportunities, collaborations, and meaningful projects."
-        />
-        <div className="mx-auto flex max-w-3xl flex-col items-center gap-5 rounded-xl border border-zinc-800 bg-zinc-900/50 p-8 text-center">
-          <p className="text-sm text-zinc-400 sm:text-base">
-            Reach out at{" "}
-            <a
-              href="mailto:mhaseebkhan.dev@gmail.com"
-              className="font-medium text-zinc-200 underline decoration-zinc-600 underline-offset-4 transition hover:text-white"
-            >
-              mhaseebk.work@gmail.com
-            </a>
-          </p>
-          <Button href="mailto:mhaseebk.work@gmail.com">Send Email</Button>
+    <section id="contact" className="contact-section">
+      <div className="section-shell contact-inner">
+        <p className="eyebrow"><span /> Start a conversation</p>
+        <h2>Have a problem?<br /><em>Let&apos;s solve it.</em></h2>
+        <p>I understand the problem, shape the solution, and help make it real.</p>
+        <div className="contact-actions">
+          <a className="button button-primary" href="mailto:mhaseebk.work@gmail.com?subject=Book%20a%20meeting">
+            Book a meeting
+          </a>
+          <a className="button button-secondary" href="mailto:mhaseebk.work@gmail.com">
+            Send an email
+          </a>
         </div>
       </div>
     </section>
